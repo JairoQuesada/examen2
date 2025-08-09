@@ -15,7 +15,7 @@ Public Class Login
                 New SqlParameter("@Contrasena", usuario.Contrasena)
             }
             ' Ejecutar la consulta para verificar el usuario
-            Dim query As String = "SELECT * FROM Usuarios WHERE Email =   @Email   AND Constrasena = @Contrasena;"
+            Dim query As String = "SELECT * FROM Usuarios WHERE Email =   @Email   AND Contrasena = @Contrasena;"
             ' Utilizar ExecuteQuery para obtener el DataTable
             Dim dataTable As DataTable = helper.ExecuteQuery(query, parametros)
 

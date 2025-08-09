@@ -13,7 +13,7 @@
         End If
     End Sub
 
-    Protected Sub btnCerrarSesion_Click(sender As Object, e As EventArgs)
+    Protected Sub lnkCerrarSesion_Click(sender As Object, e As EventArgs)
         'se limpian las session
         Session.Clear()
         Session.Abandon()

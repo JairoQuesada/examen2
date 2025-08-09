@@ -3,7 +3,7 @@
 <asp:Content ID="BodyContent" ContentPlaceHolderID="MainContent" runat="server">
 
     <main>
-        <h1>Bienvenido al Sistema, inicie sesión para continuar</h1>
+        <h1>Bienvenido al Sistema</h1>
     </main>
 
 </asp:Content>
